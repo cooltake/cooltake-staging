@@ -11,9 +11,16 @@ redirect_from:
 ---
 
 
+<p style="font-size:.8rem;color:#6b7280;margin:0 0 1.2rem;">※本記事の画像はAIで生成したイメージです。実在の人物・製品の写真ではありません。</p>
+
 ## Gibson Les Paul Customとは
 
 <figure style="margin:2rem 0;max-width:800px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 170" style="max-width:100%;height:auto;border-radius:10px;display:block;"><rect width="800" height="170" fill="#0f172a" rx="10"/><rect x="30" y="40" width="160" height="90" fill="#1e293b" rx="8" stroke="#f59e0b" stroke-width="1.5"/><text x="110" y="82" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#fcd34d" font-weight="bold">マホガニーボディ</text><text x="110" y="98" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#94a3b8">重厚サステイン</text><rect x="210" y="40" width="160" height="90" fill="#1e293b" rx="8" stroke="#f59e0b" stroke-width="1.5"/><text x="290" y="82" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#fcd34d" font-weight="bold">メイプルトップ</text><text x="290" y="98" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#94a3b8">中高域の明瞭感</text><rect x="390" y="40" width="160" height="90" fill="#292524" rx="8" stroke="#fbbf24" stroke-width="2"/><text x="470" y="74" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#fde68a" font-weight="bold">eBony指板</text><text x="470" y="90" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#fbbf24">アタック明確・</text><text x="470" y="103" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#fbbf24">Les Paul Customの証</text><rect x="570" y="40" width="200" height="90" fill="#1e293b" rx="8" stroke="#f59e0b" stroke-width="1.5"/><text x="670" y="74" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#fcd34d" font-weight="bold">Burstbucker Proハム</text><text x="670" y="90" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#94a3b8">ハムバッカー2基搭載</text><text x="670" y="103" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#94a3b8">クリーン〜ヘビーまで</text></svg></figure>
+
+<figure style="margin:1.5rem 0;">
+<img src="/assets/images/gibson-les-paul-custom-guide-img1.jpg" alt="金色のパーツと多層バインディングの黒いシングルカッタウェイのエレキギター（AI生成）" style="width:100%;border-radius:10px;height:auto;" loading="lazy">
+<figcaption style="font-size:.75rem;color:#6b7280;text-align:center;margin-top:.4rem;">イメージ（AI生成）</figcaption>
+</figure>
 
 **Gibson Les Paul Custom**<a href="https://h.accesstrade.net/sp/cc?rk=01001xqc00os63&url=https%3A%2F%2Fwww.soundhouse.co.jp%2Fsearch%2Findex%2F%3Fsearch_all%3DGibson%2520Les%2520Paul%2520Custom" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" style="display:inline-block;text-decoration:none;margin-left:.4em;vertical-align:middle;" title="サウンドハウスで見る"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" style="vertical-align:middle;"><rect width="24" height="24" rx="5" fill="#b8aee8"/><circle cx="10.5" cy="10" r="4.5" stroke="#fff" stroke-width="1.8" fill="none"/><line x1="14" y1="14" x2="18" y2="18" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg></a>（ブラックビューティーとも呼ばれる）は、1954年に登場したレスポールシリーズの格式最上位モデルです。エボニー指板・ゴールドハードウェア・多重バインディングが特徴で、プロのステージから録音現場まで幅広く使われています。
 
@@ -56,6 +63,11 @@ Customの立ち位置を一言で言うと「量産ラインの頂点」です�
 ## 音の特徴
 
 Les Paul Customの音はマホガニーボディ+メイプルトップの組み合わせで作られる**太くウォームなミッドレンジ**が特徴です。
+
+<figure style="margin:1.5rem 0;">
+<img src="/assets/images/gibson-les-paul-custom-guide-img2.jpg" alt="ステージで真空管アンプを背に黒いシングルカッタウェイのギターを弾くギタリスト（AI生成）" style="width:100%;border-radius:10px;height:auto;" loading="lazy">
+<figcaption style="font-size:.75rem;color:#6b7280;text-align:center;margin-top:.4rem;">イメージ（AI生成）</figcaption>
+</figure>
 
 - **クリーン**: レンジが広く、コードのルートが明確に聴こえる
 - **クランチ**: ヴィンテージロックに最適。ハムバッカーのコンプ感が気持ち良い

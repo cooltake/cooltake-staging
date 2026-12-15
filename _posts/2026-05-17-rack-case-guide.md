@@ -10,9 +10,16 @@ redirect_from:
   - /2026/05/17/rack-case-guide/
 ---
 
+<p style="font-size:.8rem;color:#6b7280;margin:0 0 1.2rem;">※本記事の画像はAIで生成したイメージです。実在の人物・製品の写真ではありません。</p>
+
 ## ケースの種類：用途別に分類する
 
 機材の保護・運搬に使うケースは大きく2つのカテゴリに分かれます。
+
+<figure style="margin:1.5rem 0;">
+<img src="/assets/images/rack-case-guide-img1.jpg" alt="リハーサルスタジオの機材置き場に並ぶラックケースとハードケース（AI生成）" style="width:100%;border-radius:10px;height:auto;" loading="lazy">
+<figcaption style="font-size:.75rem;color:#6b7280;text-align:center;margin-top:.4rem;">イメージ（AI生成）</figcaption>
+</figure>
 
 <figure style="margin:2rem 0;max-width:800px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" style="max-width:100%;height:auto;border-radius:10px;display:block;"><rect width="800" height="220" fill="#0f172a" rx="10"/><text x="400" y="30" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#94a3b8">ケースカテゴリ分類</text><rect x="30" y="50" width="350" height="150" fill="#1e293b" rx="8" stroke="#3b82f6" stroke-width="2"/><text x="205" y="78" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#60a5fa" font-weight="bold">運搬用ラックケース</text><text x="205" y="98" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#94a3b8">（フライトケース）</text><text x="50" y="122" font-family="sans-serif" font-size="11" fill="#cbd5e1">▸ ライブ・搬入搬出が多い現場</text><text x="50" y="142" font-family="sans-serif" font-size="11" fill="#cbd5e1">▸ アルミフレーム＋強化プラ or 合板</text><text x="50" y="162" font-family="sans-serif" font-size="11" fill="#cbd5e1">▸ キャスター付き・スタッキング対応</text><text x="50" y="182" font-family="sans-serif" font-size="11" fill="#cbd5e1">▸ ARMOR / SKB / GATOR が定番</text><rect x="420" y="50" width="350" height="150" fill="#1e293b" rx="8" stroke="#7c3aed" stroke-width="2"/><text x="595" y="78" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#a78bfa" font-weight="bold">据え置きラック</text><text x="595" y="98" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#94a3b8">（スタジオラック）</text><text x="440" y="122" font-family="sans-serif" font-size="11" fill="#cbd5e1">▸ 固定スタジオ・自宅スタジオ</text><text x="440" y="142" font-family="sans-serif" font-size="11" fill="#cbd5e1">▸ スチール / アルミフレーム</text><text x="440" y="162" font-family="sans-serif" font-size="11" fill="#cbd5e1">▸ 開放型（通気・冷却性が高い）</text><text x="440" y="182" font-family="sans-serif" font-size="11" fill="#cbd5e1">▸ DUPLEX / Penn Elcom が定番</text></svg></figure>
 
@@ -36,6 +43,11 @@ redirect_from:
 ## ラックユニット（U）の基礎知識
 
 ラック機材は「U（ユニット）」という単位で高さが規格化されています。
+
+<figure style="margin:1.5rem 0;">
+<img src="/assets/images/rack-case-guide-img2.jpg" alt="19インチのラックケースに積まれたラックマウント機材（AI生成）" style="width:100%;border-radius:10px;height:auto;" loading="lazy">
+<figcaption style="font-size:.75rem;color:#6b7280;text-align:center;margin-top:.4rem;">イメージ（AI生成）</figcaption>
+</figure>
 
 | Uサイズ | 高さ | 代表的な機材 |
 |--------|------|-----------|
