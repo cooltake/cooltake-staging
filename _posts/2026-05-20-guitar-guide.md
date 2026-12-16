@@ -10,9 +10,16 @@ redirect_from:
   - /2026/05/20/guitar-guide/
 ---
 
+<p style="font-size:.8rem;color:#6b7280;margin:0 0 1.2rem;">※本記事の画像はAIで生成したイメージです。実在の人物・製品の写真ではありません。</p>
+
 ## エレキ vs アコギ — まず「どちらを選ぶか」を決める
 
 <figure style="margin:2rem 0;max-width:800px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" style="max-width:100%;height:auto;border-radius:10px;display:block;"><rect width="800" height="220" fill="#0f172a" rx="10"/><rect x="20" y="20" width="370" height="180" fill="#1e293b" rx="8" stroke="#3b82f6" stroke-width="1.5"/><text x="205" y="52" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#60a5fa" font-weight="bold">エレキギター</text><text x="40" y="80" font-family="sans-serif" font-size="11" fill="#cbd5e1">● アンプ必須（別途¥5,000〜）</text><text x="40" y="100" font-family="sans-serif" font-size="11" fill="#cbd5e1">● 弦が細く押さえやすい</text><text x="40" y="120" font-family="sans-serif" font-size="11" fill="#cbd5e1">● ロック・ポップス・ジャズ向き</text><text x="40" y="140" font-family="sans-serif" font-size="11" fill="#cbd5e1">● 生音は小さい（夜間練習OK）</text><text x="40" y="160" font-family="sans-serif" font-size="11" fill="#94a3b8">△ 機材セット費用がかかる</text><rect x="410" y="20" width="370" height="180" fill="#1e293b" rx="8" stroke="#22c55e" stroke-width="1.5"/><text x="595" y="52" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#34d399" font-weight="bold">アコースティックギター</text><text x="430" y="80" font-family="sans-serif" font-size="11" fill="#cbd5e1">● 本体だけで演奏できる</text><text x="430" y="100" font-family="sans-serif" font-size="11" fill="#cbd5e1">● フォーク・弾き語り・ポップス向き</text><text x="430" y="120" font-family="sans-serif" font-size="11" fill="#cbd5e1">● シンプルな機材構成</text><text x="430" y="140" font-family="sans-serif" font-size="11" fill="#cbd5e1">● 生音が大きく響く</text><text x="430" y="160" font-family="sans-serif" font-size="11" fill="#94a3b8">△ 弦が太く指が痛くなりやすい</text></svg></figure>
+
+<figure style="margin:1.5rem 0;">
+<img src="/assets/images/guitar-guide-img1.jpg" alt="スタンドに並んだエレキギターとアコースティックギター（AI生成）" style="width:100%;border-radius:10px;height:auto;" loading="lazy">
+<figcaption style="font-size:.75rem;color:#6b7280;text-align:center;margin-top:.4rem;">イメージ（AI生成）</figcaption>
+</figure>
 
 ギターを始めるとき、最初の選択は「エレキ」か「アコギ」かです。どちらも正解はありません。目指す音楽ジャンルと生活環境で決まります。
 
@@ -55,6 +62,11 @@ redirect_from:
 ---
 
 ## 必要な周辺機器
+
+<figure style="margin:1.5rem 0;">
+<img src="/assets/images/guitar-guide-img2.jpg" alt="チューナー・ケーブル・ピックなどギターの周辺機器（AI生成）" style="width:100%;border-radius:10px;height:auto;" loading="lazy">
+<figcaption style="font-size:.75rem;color:#6b7280;text-align:center;margin-top:.4rem;">イメージ（AI生成）</figcaption>
+</figure>
 
 ### エレキギターを選んだ場合
 

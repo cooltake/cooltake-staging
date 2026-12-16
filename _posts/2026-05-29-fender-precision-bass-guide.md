@@ -11,9 +11,16 @@ redirect_from:
 ---
 
 
+<p style="font-size:.8rem;color:#6b7280;margin:0 0 1.2rem;">※本記事の画像はAIで生成したイメージです。実在の人物・製品の写真ではありません。</p>
+
 ## Fender Precision Bassとは
 
 <figure style="margin:2rem 0;max-width:800px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 160" style="max-width:100%;height:auto;border-radius:10px;display:block;"><rect width="800" height="160" fill="#0f172a" rx="10"/><rect x="20" y="35" width="180" height="90" fill="#1e293b" rx="8" stroke="#34d399" stroke-width="1.5"/><text x="110" y="75" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#6ee7b7" font-weight="bold">アルダーボディ</text><text x="110" y="91" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#94a3b8">バランス優秀</text><rect x="220" y="35" width="180" height="90" fill="#1e293b" rx="8" stroke="#34d399" stroke-width="1.5"/><text x="310" y="75" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#6ee7b7" font-weight="bold">スプリットコイルPU</text><text x="310" y="91" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#94a3b8">ハムキャンセル・太い音</text><rect x="420" y="35" width="180" height="90" fill="#052e16" rx="8" stroke="#4ade80" stroke-width="2"/><text x="510" y="68" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#bbf7d0" font-weight="bold">1ボリューム</text><text x="510" y="84" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#6ee7b7">+1トーン</text><text x="510" y="97" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#6ee7b7">シンプル操作</text><rect x="620" y="35" width="160" height="90" fill="#1e293b" rx="8" stroke="#34d399" stroke-width="1.5"/><text x="700" y="75" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#6ee7b7" font-weight="bold">太いCネック</text><text x="700" y="91" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#94a3b8">安定感・力強い</text></svg></figure>
+
+<figure style="margin:1.5rem 0;">
+<img src="/assets/images/fender-precision-bass-guide-img1.jpg" alt="ベースアンプの横に立てかけた黒い4弦エレキベース（AI生成）" style="width:100%;border-radius:10px;height:auto;" loading="lazy">
+<figcaption style="font-size:.75rem;color:#6b7280;text-align:center;margin-top:.4rem;">イメージ（AI生成）</figcaption>
+</figure>
 
 **Fender Precision Bass**（プレシジョンベース、通称「プレベ」）は1951年に登場した世界初のエレキベースです。スプリットコイルピックアップが生み出す**太くパワフルなサウンド**は、ロック・ポップ・パンク・オルタナティブロックの基盤を作り続けています。
 
@@ -22,6 +29,11 @@ redirect_from:
 ## 音の特徴
 
 Precision Bassの音は**シンプルで力強いミッドレンジ**が核心です。
+
+<figure style="margin:1.5rem 0;">
+<img src="/assets/images/fender-precision-bass-guide-img2.jpg" alt="リハーサルスタジオでピック弾きするベーシストの後ろ姿（AI生成）" style="width:100%;border-radius:10px;height:auto;" loading="lazy">
+<figcaption style="font-size:.75rem;color:#6b7280;text-align:center;margin-top:.4rem;">イメージ（AI生成）</figcaption>
+</figure>
 
 - **ロー域**: 重厚で存在感がある
 - **ミッド**: バンドアンサンブルの中で「抜ける」

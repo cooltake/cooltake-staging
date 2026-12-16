@@ -10,6 +10,8 @@ redirect_from:
   - /2026/05/22/drum-guide/
 ---
 
+<p style="font-size:.8rem;color:#6b7280;margin:0 0 1.2rem;">※本記事の画像はAIで生成したイメージです。実在の人物・製品の写真ではありません。</p>
+
 ## ドラムとは？ — バンドのリズムを刻む司令塔
 
 <figure style="margin:2rem 0;max-width:800px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" style="max-width:100%;height:auto;border-radius:10px;display:block;"><rect width="800" height="200" fill="#0f172a" rx="10"/><rect x="20" y="20" width="230" height="160" fill="#1e293b" rx="8" stroke="#f97316" stroke-width="2"/><text x="135" y="52" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#fb923c" font-weight="bold">ドラム ← あなた</text><text x="40" y="80" font-family="sans-serif" font-size="11" fill="#cbd5e1">● テンポの基準を作る</text><text x="40" y="100" font-family="sans-serif" font-size="11" fill="#cbd5e1">● バンド全体を引っ張る</text><text x="40" y="120" font-family="sans-serif" font-size="11" fill="#94a3b8">← リズムセクションの核</text><rect x="285" y="20" width="230" height="160" fill="#1e293b" rx="8" stroke="#22c55e" stroke-width="1.5"/><text x="400" y="52" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#34d399" font-weight="bold">ベース</text><text x="305" y="80" font-family="sans-serif" font-size="11" fill="#cbd5e1">● ドラムと合わせてグルーヴ形成</text><text x="305" y="100" font-family="sans-serif" font-size="11" fill="#cbd5e1">● 低音でハーモニーも担う</text><rect x="550" y="20" width="230" height="160" fill="#1e293b" rx="8" stroke="#f59e0b" stroke-width="1.5"/><text x="665" y="52" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#fbbf24" font-weight="bold">ギター・ボーカル</text><text x="570" y="80" font-family="sans-serif" font-size="11" fill="#cbd5e1">● メロディ・コード</text><text x="570" y="100" font-family="sans-serif" font-size="11" fill="#cbd5e1">● 前面に出るパート</text></svg></figure>
@@ -23,6 +25,11 @@ redirect_from:
 ## アコースティックドラムvs電子ドラム — 初心者は電子ドラム一択
 
 <figure style="margin:2rem 0;max-width:800px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 190" style="max-width:100%;height:auto;border-radius:10px;display:block;"><rect width="800" height="190" fill="#0f172a" rx="10"/><line x1="400" y1="10" x2="400" y2="180" stroke="#334155" stroke-width="1.5" stroke-dasharray="6,4"/><rect x="20" y="20" width="360" height="150" fill="#1e293b" rx="8" stroke="#22c55e" stroke-width="2"/><text x="200" y="50" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#34d399" font-weight="bold">電子ドラム（推奨）</text><text x="40" y="78" font-family="sans-serif" font-size="11" fill="#cbd5e1">✅ ヘッドフォンで静音練習</text><text x="40" y="98" font-family="sans-serif" font-size="11" fill="#cbd5e1">✅ 省スペース・自宅 OK</text><text x="40" y="118" font-family="sans-serif" font-size="11" fill="#cbd5e1">✅ 音量・音色を自由に変更</text><text x="40" y="138" font-family="sans-serif" font-size="11" fill="#94a3b8">△ 生ドラムの打感とは異なる</text><rect x="420" y="20" width="360" height="150" fill="#1e293b" rx="8" stroke="#ef4444" stroke-width="1.5"/><text x="600" y="50" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f87171" font-weight="bold">アコースティックドラム</text><text x="440" y="78" font-family="sans-serif" font-size="11" fill="#cbd5e1">◎ 本物の演奏感・打感</text><text x="440" y="98" font-family="sans-serif" font-size="11" fill="#cbd5e1">◎ バンド演奏に直結するサウンド</text><text x="440" y="118" font-family="sans-serif" font-size="11" fill="#94a3b8">❌ 騒音で自宅練習ほぼ不可</text><text x="440" y="138" font-family="sans-serif" font-size="11" fill="#94a3b8">❌ 設置面積が大きい・高額</text></svg></figure>
+
+<figure style="margin:1.5rem 0;">
+<img src="/assets/images/drum-guide-img1.jpg" alt="自宅の部屋に置いた電子ドラム（AI生成）" style="width:100%;border-radius:10px;height:auto;" loading="lazy">
+<figcaption style="font-size:.75rem;color:#6b7280;text-align:center;margin-top:.4rem;">イメージ（AI生成）</figcaption>
+</figure>
 
 | | 電子ドラム | アコースティックドラム |
 |--|-----------|---------------------|
@@ -82,6 +89,11 @@ redirect_from:
 ## スティックと練習パッド — 上達の秘密兵器
 
 ドラムの上達には**スティックワーク（手の動き）が最重要**です。電子ドラムがなくても、練習パッド1枚で基礎練習ができます。
+
+<figure style="margin:1.5rem 0;">
+<img src="/assets/images/drum-guide-img2.jpg" alt="練習パッドとドラムスティック（AI生成）" style="width:100%;border-radius:10px;height:auto;" loading="lazy">
+<figcaption style="font-size:.75rem;color:#6b7280;text-align:center;margin-top:.4rem;">イメージ（AI生成）</figcaption>
+</figure>
 
 | タイプ | 用途 | おすすめ |
 |-------|------|---------|

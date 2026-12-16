@@ -10,9 +10,16 @@ redirect_from:
   - /2026/05/22/bass-guide/
 ---
 
+<p style="font-size:.8rem;color:#6b7280;margin:0 0 1.2rem;">※本記事の画像はAIで生成したイメージです。実在の人物・製品の写真ではありません。</p>
+
 ## エレキベースとは？ — バンドの土台を支える楽器
 
 <figure style="margin:2rem 0;max-width:800px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" style="max-width:100%;height:auto;border-radius:10px;display:block;"><rect width="800" height="200" fill="#0f172a" rx="10"/><rect x="20" y="20" width="230" height="160" fill="#1e293b" rx="8" stroke="#3b82f6" stroke-width="1.5"/><text x="135" y="52" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#60a5fa" font-weight="bold">ドラム</text><text x="40" y="80" font-family="sans-serif" font-size="11" fill="#cbd5e1">● リズムの骨格</text><text x="40" y="100" font-family="sans-serif" font-size="11" fill="#cbd5e1">● テンポをキープ</text><rect x="285" y="20" width="230" height="160" fill="#1e293b" rx="8" stroke="#22c55e" stroke-width="2"/><text x="400" y="52" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#34d399" font-weight="bold">ベース ← あなた</text><text x="305" y="80" font-family="sans-serif" font-size="11" fill="#cbd5e1">● 低音でリズム＋ハーモニー</text><text x="305" y="100" font-family="sans-serif" font-size="11" fill="#cbd5e1">● ドラムと一体でグルーヴ形成</text><text x="305" y="120" font-family="sans-serif" font-size="11" fill="#94a3b8">← バンドのつなぎ役</text><rect x="550" y="20" width="230" height="160" fill="#1e293b" rx="8" stroke="#f59e0b" stroke-width="1.5"/><text x="665" y="52" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#fbbf24" font-weight="bold">ギター・ボーカル</text><text x="570" y="80" font-family="sans-serif" font-size="11" fill="#cbd5e1">● メロディ・コード</text><text x="570" y="100" font-family="sans-serif" font-size="11" fill="#cbd5e1">● 前面に出る存在</text></svg></figure>
+
+<figure style="margin:1.5rem 0;">
+<img src="/assets/images/bass-guide-img1.jpg" alt="リハーサルスタジオで演奏するベーシストとドラマー（AI生成）" style="width:100%;border-radius:10px;height:auto;" loading="lazy">
+<figcaption style="font-size:.75rem;color:#6b7280;text-align:center;margin-top:.4rem;">イメージ（AI生成）</figcaption>
+</figure>
 
 エレキベースはバンドの「縁の下の力持ち」です。ドラムと合わさってリズムセクションを形成し、曲のテンポ感とグルーヴを支えます。音数が少ない分、**正確に弾けるかどうかが直接バンドのサウンドに影響します**。
 
@@ -100,6 +107,11 @@ redirect_from:
 ## 練習方法 — 最初の3ヶ月でやること
 
 <figure style="margin:2rem 0;max-width:800px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 230" style="max-width:100%;height:auto;border-radius:10px;display:block;"><rect width="800" height="230" fill="#0f172a" rx="10"/><defs><marker id="ah2" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#3b82f6"/></marker></defs><circle cx="80" cy="80" r="28" fill="#3b82f6"/><text x="80" y="76" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f1f5f9" font-weight="bold">1</text><text x="80" y="92" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#bfdbfe">週</text><rect x="120" y="58" width="160" height="44" fill="#1e293b" rx="6"/><text x="200" y="76" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#f1f5f9">チューニング＋開放弦</text><text x="200" y="93" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#94a3b8">4弦の音名・構え方を習得</text><circle cx="80" cy="140" r="28" fill="#6366f1"/><text x="80" y="136" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f1f5f9" font-weight="bold">2</text><text x="80" y="152" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#c7d2fe">〜4週</text><rect x="120" y="118" width="160" height="44" fill="#1e293b" rx="6"/><text x="200" y="136" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#f1f5f9">単音フレーズ＋メトロノーム</text><text x="200" y="153" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#94a3b8">リズムキープの基礎を体に入れる</text><circle cx="390" cy="80" r="28" fill="#ec4899"/><text x="390" y="76" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f1f5f9" font-weight="bold">2</text><text x="390" y="92" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#fbcfe8">ヶ月</text><rect x="430" y="58" width="160" height="44" fill="#1e293b" rx="6"/><text x="510" y="76" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#f1f5f9">ルート音弾き習得</text><text x="510" y="93" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#94a3b8">コード進行に合わせたルート弾き</text><circle cx="390" cy="160" r="28" fill="#14b8a6"/><text x="390" y="156" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f1f5f9" font-weight="bold">3</text><text x="390" y="172" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#ccfbf1">ヶ月</text><rect x="430" y="138" width="160" height="44" fill="#1e293b" rx="6"/><text x="510" y="156" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#f1f5f9">簡単な曲を1曲通して弾く</text><text x="510" y="173" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#94a3b8">バンド練習への参加を目標に</text></svg></figure>
+
+<figure style="margin:1.5rem 0;">
+<img src="/assets/images/bass-guide-img2.jpg" alt="ヘッドホンでベースを練習する後ろ姿（AI生成）" style="width:100%;border-radius:10px;height:auto;" loading="lazy">
+<figcaption style="font-size:.75rem;color:#6b7280;text-align:center;margin-top:.4rem;">イメージ（AI生成）</figcaption>
+</figure>
 
 1. **Week 1**: チューニング習得、開放弦で4弦の音名を覚える
 2. **Week 2〜4**: メトロノームに合わせて単音フレーズを弾く（8分音符の安定が最優先）

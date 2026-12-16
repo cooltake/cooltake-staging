@@ -10,10 +10,17 @@ redirect_from:
   - /2026/05/12/audio-interface-guide/
 ---
 
+<p style="font-size:.8rem;color:#6b7280;margin:0 0 1.2rem;">※本記事の画像はAIで生成したイメージです。実在の人物・製品の写真ではありません。</p>
+
 ## オーディオインターフェースとは
 
 <figure style="margin:2rem 0;max-width:800px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" style="max-width:100%;height:auto;border-radius:10px;display:block;"><rect width="800" height="260" fill="#0f172a" rx="10"/><defs><marker id="ah" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#3b82f6"/></marker></defs><rect x="335" y="100" width="130" height="60" fill="#3b82f6" rx="10"/><text x="400" y="126" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#f1f5f9" font-weight="bold">オーディオ</text><text x="400" y="144" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#f1f5f9">インターフェース</text><rect x="25" y="43" width="130" height="44" fill="#334155" rx="8"/><text x="90" y="62" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#f1f5f9">マイク</text><text x="90" y="78" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#f1f5f9">(XLR)</text><line x1="158" y1="65" x2="332" y2="130" stroke="#3b82f6" stroke-width="2" marker-end="url(#ah)"/><rect x="25" y="108" width="130" height="44" fill="#334155" rx="8"/><text x="90" y="127" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#f1f5f9">ギター/ベース</text><text x="90" y="143" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#f1f5f9">(フォーン)</text><line x1="158" y1="130" x2="332" y2="130" stroke="#3b82f6" stroke-width="2" marker-end="url(#ah)"/><rect x="25" y="173" width="130" height="44" fill="#334155" rx="8"/><text x="90" y="192" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#f1f5f9">キーボード</text><text x="90" y="208" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#f1f5f9">(LINE)</text><line x1="158" y1="195" x2="332" y2="130" stroke="#3b82f6" stroke-width="2" marker-end="url(#ah)"/><rect x="645" y="64" width="130" height="44" fill="#334155" rx="8"/><text x="710" y="83" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#f1f5f9">DAWソフト</text><text x="710" y="99" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#f1f5f9">(PC)</text><line x1="468" y1="130" x2="642" y2="86" stroke="#3b82f6" stroke-width="2" marker-end="url(#ah)"/><rect x="645" y="150" width="130" height="44" fill="#334155" rx="8"/><text x="710" y="169" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#f1f5f9">ヘッドフォン</text><text x="710" y="185" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#f1f5f9">/モニター</text><line x1="468" y1="130" x2="642" y2="172" stroke="#3b82f6" stroke-width="2" marker-end="url(#ah)"/></svg></figure>
 
+
+<figure style="margin:1.5rem 0;">
+<img src="/assets/images/audio-interface-guide-img1.jpg" alt="ノートPC・マイク・ヘッドホンとつないだ小型オーディオインターフェース（AI生成）" style="width:100%;border-radius:10px;height:auto;" loading="lazy">
+<figcaption style="font-size:.75rem;color:#6b7280;text-align:center;margin-top:.4rem;">イメージ（AI生成）</figcaption>
+</figure>
 
 マイクや楽器の音をパソコンへ取り込むための機器です。スマートフォンやパソコンの内蔵マイクでは音質・レイテンシー（遅延）の両面で限界があります。本格的なDTMや宅録を始めるなら、オーディオインターフェースは最初に揃えるべき機材の一つです。
 
@@ -91,6 +98,11 @@ Focusrite Scarlettシリーズは世界シェアNo.1のオーディオインタ�
 2. 専用ドライバーをダウンロード・インストール（Macはドライバー不要の場合も）
 3. DAWの「オーディオ設定」でデバイスを選択
 4. バッファーサイズを128〜256サンプルに設定してレイテンシーを調整
+
+<figure style="margin:1.5rem 0;">
+<img src="/assets/images/audio-interface-guide-img2.jpg" alt="オーディオインターフェースにXLRケーブルを差し込む手元（AI生成）" style="width:100%;border-radius:10px;height:auto;" loading="lazy">
+<figcaption style="font-size:.75rem;color:#6b7280;text-align:center;margin-top:.4rem;">イメージ（AI生成）</figcaption>
+</figure>
 
 ---
 

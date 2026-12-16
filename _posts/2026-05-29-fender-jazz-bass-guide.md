@@ -11,9 +11,16 @@ redirect_from:
 ---
 
 
+<p style="font-size:.8rem;color:#6b7280;margin:0 0 1.2rem;">※本記事の画像はAIで生成したイメージです。実在の人物・製品の写真ではありません。</p>
+
 ## Fender Jazz Bassとは
 
 <figure style="margin:2rem 0;max-width:800px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 160" style="max-width:100%;height:auto;border-radius:10px;display:block;"><rect width="800" height="160" fill="#0f172a" rx="10"/><rect x="20" y="35" width="175" height="90" fill="#1e293b" rx="8" stroke="#a78bfa" stroke-width="1.5"/><text x="107" y="75" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#c4b5fd" font-weight="bold">スリムネック</text><text x="107" y="91" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#94a3b8">1弦側が細い形状</text><rect x="215" y="35" width="175" height="90" fill="#1e293b" rx="8" stroke="#a78bfa" stroke-width="1.5"/><text x="302" y="75" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#c4b5fd" font-weight="bold">2基シングルコイル</text><text x="302" y="91" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#94a3b8">ブリッジPU・ネックPU</text><rect x="410" y="35" width="175" height="90" fill="#2e1065" rx="8" stroke="#8b5cf6" stroke-width="2"/><text x="497" y="68" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#ddd6fe" font-weight="bold">独立ボリューム</text><text x="497" y="84" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#c4b5fd">2ボリューム+1トーン</text><text x="497" y="97" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#c4b5fd">音色の幅が広い</text><rect x="605" y="35" width="175" height="90" fill="#1e293b" rx="8" stroke="#a78bfa" stroke-width="1.5"/><text x="692" y="75" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#c4b5fd" font-weight="bold">アルダーボディ</text><text x="692" y="91" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#94a3b8">軽量・バランス優秀</text></svg></figure>
+
+<figure style="margin:1.5rem 0;">
+<img src="/assets/images/fender-jazz-bass-guide-img1.jpg" alt="サンバーストのオフセット形状の4弦エレキベース（AI生成）" style="width:100%;border-radius:10px;height:auto;" loading="lazy">
+<figcaption style="font-size:.75rem;color:#6b7280;text-align:center;margin-top:.4rem;">イメージ（AI生成）</figcaption>
+</figure>
 
 **Fender Jazz Bass**（ジャズベース、通称「ジャズベ」）は1960年に登場したFenderのベースです。スリムなネックと2基のシングルコイルピックアップが生み出す**明瞭でアーティキュレーションに富んだサウンド**が特徴で、ジャズ・フュージョン・ファンク・ロックなど幅広いジャンルで使用されています。
 
@@ -27,6 +34,11 @@ redirect_from:
 | **リア（ブリッジ側）全開** | ブライト・シャープ・スラップ向き |
 | **両方全開** | バランスが良い・どのジャンルにも対応 |
 | **バランス調整** | 独立ボリュームで無限の音作りが可能 |
+
+<figure style="margin:1.5rem 0;">
+<img src="/assets/images/fender-jazz-bass-guide-img2.jpg" alt="ブリッジ側で4弦ベースを指弾きする右手（AI生成）" style="width:100%;border-radius:10px;height:auto;" loading="lazy">
+<figcaption style="font-size:.75rem;color:#6b7280;text-align:center;margin-top:.4rem;">イメージ（AI生成）</figcaption>
+</figure>
 
 ジャズベの最大の特徴は**2つのボリュームを個別に調整できる点**です。両方を少し絞ったり片方を絞ったりすることで、プレベには出せないニュアンスの音が作れます。
 
