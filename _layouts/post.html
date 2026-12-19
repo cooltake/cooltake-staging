@@ -132,8 +132,8 @@ layout: default
   }
   .post-content h4 { font-size: .97rem; font-weight: 700; margin: 28px 0 10px; color: #111827; }
   .post-content p { margin-bottom: 20px; color: #374151; }
-  .post-content a { color: #2563eb !important; border-bottom: 1px solid rgba(37,99,235,.25); text-decoration: none; }
-  .post-content a:hover { border-color: #2563eb; }
+  .post-content a { color: #1d4ed8 !important; border-bottom: 1px solid rgba(29,78,216,.5); text-decoration: none; }
+  .post-content a:hover { border-color: #1d4ed8; }
   .post-content ul, .post-content ol { margin: 16px 0 24px 28px; }
   .post-content li { margin-bottom: 8px; color: #374151; }
   .post-content strong { color: #111827; font-weight: 700; }
@@ -149,7 +149,9 @@ layout: default
 
   .post-content figure { margin: 32px 0; }
   .post-content figure img { max-width: 100%; border-radius: 10px; display: block; border: none !important; }
-  .post-content figcaption { font-size: .75rem; color: #6b7280; margin-top: 8px; text-align: center; }
+  .post-content figcaption { font-size: .75rem; color: #4b5563; margin-top: 8px; text-align: center; }
+  /* アクセシビリティ（2026-12-19）: 記事内に直接書いた補足の灰色（#6b7280）を、地色との明暗差4.5以上の濃さにする */
+  .post-content [style*="color:#6b7280"], .post-content [style*="color: #6b7280"] { color: #4b5563 !important; }
 
   .post-content div[style*="background:#e8f4fb"] p,
   .post-content div[style*="background:#fdf3ee"] p { margin-bottom: 0 !important; }
@@ -197,7 +199,7 @@ layout: default
       content: "→ 横にスクロールできます";
       display: block;
       font-size: .7rem;
-      color: #6b7280;
+      color: #4b5563;
       text-align: right;
       margin-top: 6px;
     }
@@ -276,5 +278,18 @@ layout: default
     btn.style.display=window.scrollY>300?"flex":"none";
   });
 })();
+</script>
+<script>
+// アクセシビリティ（2026-12-19）: 横にスクロールする図・表を、キーボード（Tab）でも動かせるようにする
+window.addEventListener('load',function(){
+  document.querySelectorAll('.post-content figure,.post-content table,.post-content pre,.post-content div').forEach(function(el){
+    if(el.hasAttribute('tabindex')||el.scrollWidth<=el.clientWidth+1)return;
+    var ox=getComputedStyle(el).overflowX;
+    if(ox!=='auto'&&ox!=='scroll')return;
+    if(el.querySelector('a[href],button,input,select,textarea,[tabindex]'))return;
+    el.setAttribute('tabindex','0');
+    if(el.tagName!=='TABLE'&&!el.getAttribute('role')){el.setAttribute('role','region');el.setAttribute('aria-label','横にスクロールできる図・表');}
+  });
+});
 </script>
 </article>

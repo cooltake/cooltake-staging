@@ -239,7 +239,7 @@
       <button class="genre-btn" data-genre="AI音楽">AI音楽</button>
     </div>
     <div class="filter-right">
-      <select class="sort-select" id="sortSelect">
+      <select class="sort-select" id="sortSelect" aria-label="並び順">
         <option value="new">新着順</option>
         <option value="popular">人気順</option>
       </select>
@@ -428,6 +428,7 @@
   window.playYouTube = function (img) {
     const fr = document.createElement('iframe');
     fr.src = 'https://www.youtube.com/embed/' + encodeURIComponent(img.dataset.yt) + '?autoplay=1';
+    fr.title = 'YouTubeプレーヤー';
     fr.allow = 'autoplay; encrypted-media';
     fr.allowFullscreen = true;
     img.parentElement.replaceChildren(fr);
@@ -442,7 +443,7 @@
       return `<div class="embed-wrap">
         <img class="embed-thumb" src="${thumb}" alt="" loading="lazy"
           data-yt="${vid}" onclick="playYouTube(this)">
-        <button class="play-btn" onclick="this.parentElement.querySelector('.embed-thumb').click()">
+        <button class="play-btn" aria-label="再生" onclick="this.parentElement.querySelector('.embed-thumb').click()">
           <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
         </button>
       </div>`;
@@ -450,25 +451,25 @@
     const scMatch = url.includes('soundcloud.com');
     if (scMatch) {
       return `<div class="embed-wrap">
-        <iframe src="https://w.soundcloud.com/player/?url=${encodeURIComponent(url)}&color=%233b82f6&auto_play=false&hide_related=true&show_comments=false" allow="autoplay"></iframe>
+        <iframe src="https://w.soundcloud.com/player/?url=${encodeURIComponent(url)}&color=%233b82f6&auto_play=false&hide_related=true&show_comments=false" title="SoundCloudプレーヤー" allow="autoplay"></iframe>
       </div>`;
     }
     const ncMatch = url.match(/nicovideo\.jp\/watch\/(sm\d+)/);
     if (ncMatch) {
       return `<div class="embed-wrap">
-        <iframe src="https://embed.nicovideo.jp/watch/${ncMatch[1]}/script?w=800&h=450" allowfullscreen></iframe>
+        <iframe src="https://embed.nicovideo.jp/watch/${ncMatch[1]}/script?w=800&h=450" title="ニコニコ動画プレーヤー" allowfullscreen></iframe>
       </div>`;
     }
     const sunoMatch = url.match(/suno\.com\/(?:song|embed)\/([0-9a-f-]{36})/);
     if (sunoMatch) {
       return `<div class="embed-wrap" style="padding-top:0;height:240px">
-        <iframe src="https://suno.com/embed/${sunoMatch[1]}" allow="autoplay; encrypted-media" loading="lazy"></iframe>
+        <iframe src="https://suno.com/embed/${sunoMatch[1]}" title="Sunoプレーヤー" allow="autoplay; encrypted-media" loading="lazy"></iframe>
       </div>`;
     }
     const spMatch = url.match(/open\.spotify\.com\/(track|album|playlist)\/([\w]+)/);
     if (spMatch) {
       return `<div class="embed-wrap" style="padding-top:80px">
-        <iframe src="https://open.spotify.com/embed/${spMatch[1]}/${spMatch[2]}" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+        <iframe src="https://open.spotify.com/embed/${spMatch[1]}/${spMatch[2]}" title="Spotifyプレーヤー" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
       </div>`;
     }
     return `<div class="embed-wrap" style="padding-top:0;height:60px;display:flex;align-items:center;justify-content:center;background:#05080f">
