@@ -14,23 +14,23 @@
   <div style="display:flex;flex-wrap:wrap;gap:.8rem;">
     {% if prev_post %}
     <a href="{{ prev_post.url }}" style="flex:1;min-width:200px;display:block;padding:.6rem 1.1rem;background:#e8edf2;border:1px solid #c8c5c0;border-radius:8px;color:#1e3a5f;text-decoration:none;font-size:.85rem;line-height:1.5;">
-      <span style="display:block;font-size:.72rem;opacity:.75;margin-bottom:2px;">← 前の記事</span>
+      <span style="display:block;font-size:.72rem;margin-bottom:2px;">← 前の記事</span>
       <span>{{ prev_post.title }}</span>
     </a>
     {% else %}
-    <div style="flex:1;min-width:200px;display:block;padding:.6rem 1.1rem;background:#f0f1f3;border:1px solid #dcd9d4;border-radius:8px;color:#9ca3af;font-size:.85rem;line-height:1.5;">
-      <span style="display:block;font-size:.72rem;opacity:.8;margin-bottom:2px;">← 前の記事</span>
+    <div style="flex:1;min-width:200px;display:block;padding:.6rem 1.1rem;background:#f0f1f3;border:1px solid #dcd9d4;border-radius:8px;color:#4b5563;font-size:.85rem;line-height:1.5;">
+      <span style="display:block;font-size:.72rem;margin-bottom:2px;">← 前の記事</span>
       <span>第1回が最初の記事です</span>
     </div>
     {% endif %}
     {% if next_post %}
     <a href="{{ next_post.url }}" style="flex:1;min-width:200px;text-align:right;display:block;padding:.6rem 1.1rem;background:#e8edf2;border:1px solid #c8c5c0;border-radius:8px;color:#1e3a5f;text-decoration:none;font-size:.85rem;line-height:1.5;">
-      <span style="display:block;font-size:.72rem;opacity:.75;margin-bottom:2px;">次の記事 →</span>
+      <span style="display:block;font-size:.72rem;margin-bottom:2px;">次の記事 →</span>
       <span>{{ next_post.title }}</span>
     </a>
     {% else %}
-    <div style="flex:1;min-width:200px;text-align:right;display:block;padding:.6rem 1.1rem;background:#f0f1f3;border:1px solid #dcd9d4;border-radius:8px;color:#9ca3af;font-size:.85rem;line-height:1.5;">
-      <span style="display:block;font-size:.72rem;opacity:.8;margin-bottom:2px;">次の記事 →</span>
+    <div style="flex:1;min-width:200px;text-align:right;display:block;padding:.6rem 1.1rem;background:#f0f1f3;border:1px solid #dcd9d4;border-radius:8px;color:#4b5563;font-size:.85rem;line-height:1.5;">
+      <span style="display:block;font-size:.72rem;margin-bottom:2px;">次の記事 →</span>
       <span>第12回が最終回です</span>
     </div>
     {% endif %}

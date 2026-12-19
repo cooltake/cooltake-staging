@@ -152,6 +152,7 @@ layout: default
   .post-content figcaption { font-size: .75rem; color: #4b5563; margin-top: 8px; text-align: center; }
   /* アクセシビリティ（2026-12-19）: 記事内に直接書いた補足の灰色（#6b7280・#64748b）を、地色との明暗差4.5以上の濃さにする */
   .post-content [style*="color:#6b7280"], .post-content [style*="color: #6b7280"], .post-content [style*="color:#64748b"], .post-content [style*="color: #64748b"] { color: #4b5563 !important; }
+  .post-content [style*="background:#1e1b4b"] a { color: #c7d2fe !important; border-color: rgba(199,210,254,.5); }
 
   .post-content div[style*="background:#e8f4fb"] p,
   .post-content div[style*="background:#fdf3ee"] p { margin-bottom: 0 !important; }
@@ -282,6 +283,9 @@ layout: default
 <script>
 // アクセシビリティ（2026-12-19）: 横にスクロールする図・表を、キーボード（Tab）でも動かせるようにする
 window.addEventListener('load',function(){
+  document.querySelectorAll('.post-content .task-list-item > input').forEach(function(el){
+    if(!el.getAttribute('aria-label'))el.setAttribute('aria-label',(el.parentElement.textContent||'').replace(/\s+/g,' ').trim().slice(0,60));
+  });
   document.querySelectorAll('.post-content figure,.post-content table,.post-content pre,.post-content div').forEach(function(el){
     if(el.hasAttribute('tabindex')||el.scrollWidth<=el.clientWidth)return;
     var ox=getComputedStyle(el).overflowX;
